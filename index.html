@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BRIVAL S.A.S. — Suministros de Bridas, Válvulas y Accesorios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --steel-dark: #181c20;
+      --steel-mid: #3a424c;
+      --silver-light: #e5e8ec;
+      --brival-navy: #143663;
+      --brival-navy-bright: #1e4f8f;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f6f8;
+      color: #1e242b;
+      margin: 0;
+    }
+
+    h1, h2, h3, .font-industrial {
+      font-family: 'Rajdhani', sans-serif;
+    }
+
+    /* Acabado de acero cepillado y grises del logo */
+    .brushed-steel-header {
+      background:
+        linear-gradient(90deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.18) 25%, rgba(255,255,255,0.04) 50%, rgba(255,255,255,0.15) 75%, rgba(255,255,255,0.05) 100%),
+        linear-gradient(180deg, #4b545f 0%, #2c323a 55%, #1c2026 100%);
+    }
+
+    .metallic-silver-banner {
+      background:
+        linear-gradient(115deg, #d7dce2 0%, #f7f9fb 35%, #c5ccd4 68%, #eef2f6 100%);
+    }
+
+    .tab-btn {
+      position: relative;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background-color: #ffffff;
+      color: #143663;
+      font-weight: 700;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.14);
+    }
+
+    .tab-btn:not(.active):hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .spec-card {
+      background: #ffffff;
+      border: 1px solid #d5dbe2;
+      border-top: 4px solid #4b545f;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-top-color 0.2s ease;
+    }
+
+    .spec-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px -8px rgba(24, 28, 32, 0.16);
+      border-top-color: #143663;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ENCABEZADO EN ACERO GRIS Y BLANCO -->
+  <header class="brushed-steel-header text-white border-b border-slate-700 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 pt-5">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-5">
+        <div class="flex items-center gap-4">
+          <!-- Emblema SVG inspirado en el logo BRIVAL S.A.S. -->
+          <div class="w-16 h-16 rounded-full bg-gradient-to-br from-slate-200 via-slate-400 to-slate-700 p-0.5 shadow-xl shrink-0">
+            <div class="w-full h-full rounded-full bg-[#111418] flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-14 h-14" aria-label="Logo BRIVAL S.A.S.">
+                <defs>
+                  <linearGradient id="flangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f1f5f9" />
+                    <stop offset="50%" stop-color="#94a3b8" />
+                    <stop offset="100%" stop-color="#cbd5e1" />
+                  </linearGradient>
+                  <linearGradient id="valveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#2b6cb0" />
+                    <stop offset="100%" stop-color="#143663" />
+                  </linearGradient>
+                </defs>
+                <!-- Brida exterior plateada -->
+                <circle cx="50" cy="50" r="43" fill="none" stroke="url(#flangeGrad)" stroke-width="10" stroke-dasharray="18 4" />
+                <circle cx="50" cy="50" r="37" fill="none" stroke="#e2e8f0" stroke-width="2" />
+                <!-- Anillo interior azul marino -->
+                <circle cx="50" cy="50" r="27" fill="none" stroke="url(#valveGrad)" stroke-width="5" stroke-dasharray="48 10" />
+                <!-- Cuerpo de válvula de bola y manija -->
+                <rect x="24" y="42" width="52" height="16" rx="3" fill="url(#valveGrad)" />
+                <rect x="39" y="37" width="22" height="26" rx="2" fill="#1e4f8f" stroke="#cbd5e1" stroke-width="1.2" />
+                <rect x="46" y="29" width="8" height="8" fill="#cbd5e1" />
+                <path d="M50 29 L50 22 L82 22" fill="none" stroke="url(#valveGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2.5">
+              <span class="font-industrial text-3xl md:text-4xl font-bold tracking-wider text-white">
+                BRIVAL <span class="text-slate-300">S.A.S.</span>
+              </span>
+              <span class="hidden sm:inline-block text-[11px] uppercase tracking-widest px-2.5 py-0.5 rounded bg-white/10 text-slate-200 border border-white/20">
+                API · ASME · ASTM
+              </span>
+            </div>
+            <p class="text-sm md:text-base text-slate-200 font-medium">
+              Suministros de Bridas, Válvulas y Accesorios
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 text-xs md:text-sm">
+          <button onclick="switchTab('contacto')" class="px-4 py-2 rounded bg-white text-slate-900 font-semibold hover:bg-slate-100 transition shadow">
+            Solicitar Cotización
+          </button>
+          <a href="https://wa.me/573000000000?text=Hola%20BRIVAL%20S.A.S.%2C%20deseo%20cotizar%20suministros%20industriales." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold border border-blue-400/30 transition">
+            WhatsApp B2B
+          </a>
+        </div>
+      </div>
+
+      <!-- PESTAÑAS DE NAVEGACIÓN (ESTILO IGUAL AL SITIO DE REFERENCIA) -->
+      <nav aria-label="Navegación principal" class="flex flex-wrap gap-1 pt-1">
+        <button data-tab="inicio" onclick="switchTab('inicio')" class="tab-btn active px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+          Inicio
+        </button>
+        <button data-tab="nosotros" onclick="switchTab('nosotros')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+          Nosotros
+        </button>
+        <button data-tab="productos" onclick="switchTab('productos')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+          Productos
+        </button>
+        <button data-tab="servicios" onclick="switchTab('servicios')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+          Servicios
+        </button>
+        <button data-tab="contacto" onclick="switchTab('contacto')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+          Contacto
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-8">
+
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="tab-inicio" class="tab-panel space-y-8">
+      <div class="metallic-silver-banner rounded-xl border border-slate-300 p-6 md:p-10 shadow-sm">
+        <div class="max-w-3xl space-y-4">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest px-3 py-1 rounded bg-[#143663] text-white">
+            Conducción y Control de Fluidos de Alta Presión
+          </span>
+          <h1 class="font-industrial text-3xl md:text-5xl font-bold text-slate-900 leading-tight">
+            BRIVAL S.A.S. — Suministros de Bridas, Válvulas y Accesorios
+          </h1>
+          <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+            Distribución especializada para la industria petrolera, petroquímica y de gas bajo estándares internacionales <strong>API, ASME y ASTM</strong>, con trazabilidad documental completa y despacho logístico oportuno.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="switchTab('productos')" class="px-5 py-2.5 rounded-lg bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold text-sm transition">
+              Ver Líneas de Producto
+            </button>
+            <button onclick="switchTab('nosotros')" class="px-5 py-2.5 rounded-lg bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-300 transition">
+              Misión, Visión y Valores
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resumen rápido de líneas -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="spec-card rounded-lg p-6">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#143663] mb-1">Línea 01</p>
+          <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-2">Válvulas Industriales</h2>
+          <p class="text-sm text-slate-600 mb-4">
+            Bola, compuerta, retención y globo en clases ANSI/ASME 150 a 2500 (API 6D, API 600 y API 602).
+          </p>
+          <button onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="text-sm font-semibold text-[#143663] hover:underline">
+            Solicitar cotización →
+          </button>
+        </div>
+
+        <div class="spec-card rounded-lg p-6">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#143663] mb-1">Línea 02</p>
+          <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-2">Bridas Especializadas</h2>
+          <p class="text-sm text-slate-600 mb-4">
+            Welding Neck, Slip-On, Blind, roscadas y Lap Joint en ASTM A105 y ASTM A182 (ASME B16.5 y B16.47).
+          </p>
+          <button onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="text-sm font-semibold text-[#143663] hover:underline">
+            Solicitar cotización →
+          </button>
+        </div>
+
+        <div class="spec-card rounded-lg p-6">
+          <p class="text-xs font-bold uppercase tracking-wider text-[#143663] mb-1">Línea 03</p>
+          <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-2">Accesorios de Conexión</h2>
+          <p class="text-sm text-slate-600 mb-4">
+            Buttweld, forjados NPT/Socket Weld 3000 y 6000 lb, espárragos ASTM A193 B7 y juntas espirometálicas.
+          </p>
+          <button onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="text-sm font-semibold text-[#143663] hover:underline">
+            Solicitar cotización →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: NOSOTROS -->
+    <section id="tab-nosotros" class="tab-panel hidden space-y-8">
+      <div class="bg-white rounded-xl border border-slate-300 p-6 md:p-8 shadow-sm">
+        <h1 class="font-industrial text-3xl md:text-4xl font-bold text-slate-900 mb-6 border-b border-slate-200 pb-3">
+          Nosotros — BRIVAL S.A.S.
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-6">
+            <h2 class="font-industrial text-2xl font-bold text-[#143663] mb-3">Misión</h2>
+            <p class="text-slate-700 leading-relaxed text-sm md:text-base">
+              "En BRIVAL S.A.S. comercializamos y distribuimos soluciones integrales en conducción y control de fluidos de alta presión para la industria petrolera, petroquímica y de gas. Nos comprometemos a suministrar bridas, válvulas y accesorios que cumplen con los más estrictos estándares internacionales de calidad y certificación (API, ASME, ASTM), garantizando la continuidad operativa, la seguridad de los procesos y el respaldo logístico inmediato que nuestros clientes estratégicos exigen."
+            </p>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-6">
+            <h2 class="font-industrial text-2xl font-bold text-[#143663] mb-3">Visión</h2>
+            <p class="text-slate-700 leading-relaxed text-sm md:text-base">
+              "Para el año 2031, BRIVAL S.A.S. será reconocida a nivel nacional como el aliado comercial y distribuidor líder en la cadena de suministro de componentes críticos para el sector hidrocarburos en Colombia. Consolidaremos nuestro posicionamiento mediante la expansión de nuestro stock permanente, la digitalización de nuestros canales de atención B2B y el desarrollo de alianzas globales con fabricantes certificados, garantizando entregas eficientes y seguras en los principales campos de operación del país."
+            </p>
+          </div>
+        </div>
+
+        <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-4">Valores Corporativos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="p-5 rounded-lg bg-[#eef1f5] border border-slate-300">
+            <h3 class="font-industrial text-xl font-bold text-slate-900 mb-2">Confiabilidad Técnica</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Cada producto entregado cuenta con trazabilidad completa, certificados de calidad de origen y cumple rigurosamente las normas internacionales.
+            </p>
+          </div>
+          <div class="p-5 rounded-lg bg-[#eef1f5] border border-slate-300">
+            <h3 class="font-industrial text-xl font-bold text-slate-900 mb-2">Eficiencia Logística</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Entendemos que un retraso en campo cuesta millones; por ello, optimizamos los tiempos de respuesta y despacho hacia los proyectos.
+            </p>
+          </div>
+          <div class="p-5 rounded-lg bg-[#eef1f5] border border-slate-300">
+            <h3 class="font-industrial text-xl font-bold text-slate-900 mb-2">Integridad y Seguridad</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Priorizamos soluciones que mitiguen riesgos operativos, protegiendo la infraestructura de nuestros clientes y el medio ambiente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PRODUCTOS -->
+    <section id="tab-productos" class="tab-panel hidden space-y-6">
+      <div class="bg-white rounded-xl border border-slate-300 p-6 md:p-8 shadow-sm">
+        <div class="mb-6 border-b border-slate-200 pb-4">
+          <h1 class="font-industrial text-3xl md:text-4xl font-bold text-slate-900">
+            Nuestras Líneas de Producto
+          </h1>
+          <p class="text-slate-600 mt-1 text-sm md:text-base">
+            Garantizamos la integridad de sus sistemas de tuberías mediante el suministro de componentes fabricados bajo las más estrictas especificaciones internacionales.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+          <!-- 1. Válvulas -->
+          <article class="spec-card rounded-lg p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Línea 1</span>
+                <h2 class="font-industrial text-2xl font-bold text-slate-900">Válvulas Industriales de Alta Presión</h2>
+                <p class="text-sm text-slate-600">Soluciones de aislamiento y control de flujo con certificación de pruebas de fábrica.</p>
+              </div>
+              <button onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+                Solicitar Cotización
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-slate-700 bg-slate-50 p-4 rounded border border-slate-200">
+              <ul class="space-y-1.5 list-disc list-inside">
+                <li><strong>Válvulas de Bola (Ball Valves):</strong> Diseños flotantes y trunnion, paso completo o reducido.</li>
+                <li><strong>Válvulas de Compuerta (Gate Valves):</strong> Con vástago ascendente y cuña sólida o flexible para alta resistencia.</li>
+                <li><strong>Válvulas de Retención y Globo (Check &amp; Globe):</strong> Control de contraflujo y regulación fina.</li>
+              </ul>
+              <div class="border-t md:border-t-0 md:border-l border-slate-200 pt-3 md:pt-0 md:pl-4">
+                <p class="font-semibold text-slate-900 mb-1">Especificaciones Técnicas:</p>
+                <p>Clases ANSI/ASME 150 hasta 2500. Diseños bajo normas API 6D, API 600 y API 602.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Bridas -->
+          <article class="spec-card rounded-lg p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Línea 2</span>
+                <h2 class="font-industrial text-2xl font-bold text-slate-900">Bridas Especializadas (Flanges)</h2>
+                <p class="text-sm text-slate-600">Componentes de conexión esenciales para soportar altas presiones y cambios de temperatura severos.</p>
+              </div>
+              <button onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+                Solicitar Cotización
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-700 bg-slate-50 p-4 rounded border border-slate-200">
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Tipos disponibles:</p>
+                <p>Bridas con cuello para soldar (Welding Neck), deslizantes (Slip-On), ciegas (Blind), roscadas y de junta de solapa (Lap Joint).</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Caras de contacto:</p>
+                <p>Resaltada (RF), cara plana (FF) y junta de anillo (RTJ).</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Materiales y Normas:</p>
+                <p>Aceros al carbono ASTM A105 y aceros inoxidables ASTM A182. Dimensionamiento según ASME B16.5 y ASME B16.47.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Accesorios -->
+          <article class="spec-card rounded-lg p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Línea 3</span>
+                <h2 class="font-industrial text-2xl font-bold text-slate-900">Accesorios de Conexión (Fittings)</h2>
+                <p class="text-sm text-slate-600">Componentes forjados y para soldar a tope que aseguran juntas herméticas libres de fugas.</p>
+              </div>
+              <button onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+                Solicitar Cotización
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-700 bg-slate-50 p-4 rounded border border-slate-200">
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Accesorios para soldar a tope (Buttweld):</p>
+                <p>Codos de radio largo/corto, tees rectas y reductoras, reducciones concéntricas y excéntricas (Norma ASME A235 WPB).</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Accesorios Forjados (Forged Fittings):</p>
+                <p>Conexiones roscadas NPT o Socket Weld de alta presión en 3000 y 6000 libras (ASME B16.11 A-105).</p>
+              </div>
+              <div>
+                <p class="font-semibold text-slate-900 mb-1">Espárragos y Empaquetaduras:</p>
+                <p>Tornillería ASTM A193 B7 con tuercas A194 2H, combinados con juntas espirometalálicas (Spiral Wound) para un sellado óptimo.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: SERVICIOS -->
+    <section id="tab-servicios" class="tab-panel hidden space-y-6">
+      <div class="bg-white rounded-xl border border-slate-300 p-6 md:p-8 shadow-sm">
+        <div class="mb-6 border-b border-slate-200 pb-4">
+          <h1 class="font-industrial text-3xl md:text-4xl font-bold text-slate-900">
+            Presentación de Servicios Estratégicos
+          </h1>
+          <p class="text-slate-600 mt-1 text-sm md:text-base">
+            Más que un proveedor de materiales, nos convertimos en el soporte operativo de su departamento de compras y mantenimiento.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="rounded-xl border border-slate-300 bg-gradient-to-b from-slate-50 to-white p-6 shadow-sm">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-slate-800 text-white mb-3">
+              Calidad y Documentación
+            </span>
+            <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-3">
+              Gestión de Trazabilidad y Calidad de Materiales
+            </h2>
+            <p class="text-sm md:text-base text-slate-700 leading-relaxed">
+              Cada despacho realizado por BRIVAL S.A.S. va acompañado de su respectivo dossier técnico digitalizado. Este incluye los certificados de calidad del fabricante original (<strong>MTR - Mill Test Reports</strong>) que garantizan la composición química, propiedades mecánicas y pruebas hidrostáticas exigidas por las interventorías.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-slate-300 bg-gradient-to-b from-slate-50 to-white p
