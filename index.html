@@ -28,7 +28,6 @@
       font-family: 'Rajdhani', sans-serif;
     }
 
-    /* Acabado de acero cepillado y grises del logo */
     .brushed-steel-header {
       background:
         linear-gradient(90deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.18) 25%, rgba(255,255,255,0.04) 50%, rgba(255,255,255,0.15) 75%, rgba(255,255,255,0.05) 100%),
@@ -78,7 +77,6 @@
     <div class="max-w-6xl mx-auto px-4 pt-5">
       <div class="flex flex-col md:flex-row items-center justify-between gap-4 pb-5">
         <div class="flex items-center gap-4">
-          <!-- Emblema SVG inspirado en el logo BRIVAL S.A.S. -->
           <div class="w-16 h-16 rounded-full bg-gradient-to-br from-slate-200 via-slate-400 to-slate-700 p-0.5 shadow-xl shrink-0">
             <div class="w-full h-full rounded-full bg-[#111418] flex items-center justify-center">
               <svg viewBox="0 0 100 100" class="w-14 h-14" aria-label="Logo BRIVAL S.A.S.">
@@ -93,12 +91,9 @@
                     <stop offset="100%" stop-color="#143663" />
                   </linearGradient>
                 </defs>
-                <!-- Brida exterior plateada -->
                 <circle cx="50" cy="50" r="43" fill="none" stroke="url(#flangeGrad)" stroke-width="10" stroke-dasharray="18 4" />
                 <circle cx="50" cy="50" r="37" fill="none" stroke="#e2e8f0" stroke-width="2" />
-                <!-- Anillo interior azul marino -->
                 <circle cx="50" cy="50" r="27" fill="none" stroke="url(#valveGrad)" stroke-width="5" stroke-dasharray="48 10" />
-                <!-- Cuerpo de válvula de bola y manija -->
                 <rect x="24" y="42" width="52" height="16" rx="3" fill="url(#valveGrad)" />
                 <rect x="39" y="37" width="22" height="26" rx="2" fill="#1e4f8f" stroke="#cbd5e1" stroke-width="1.2" />
                 <rect x="46" y="29" width="8" height="8" fill="#cbd5e1" />
@@ -123,7 +118,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2 text-xs md:text-sm">
-          <button onclick="switchTab('contacto')" class="px-4 py-2 rounded bg-white text-slate-900 font-semibold hover:bg-slate-100 transition shadow">
+          <button type="button" onclick="switchTab('contacto')" class="px-4 py-2 rounded bg-white text-slate-900 font-semibold hover:bg-slate-100 transition shadow">
             Solicitar Cotización
           </button>
           <a href="https://wa.me/573000000000?text=Hola%20BRIVAL%20S.A.S.%2C%20deseo%20cotizar%20suministros%20industriales." target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold border border-blue-400/30 transition">
@@ -132,21 +127,21 @@
         </div>
       </div>
 
-      <!-- PESTAÑAS DE NAVEGACIÓN (ESTILO IGUAL AL SITIO DE REFERENCIA) -->
+      <!-- PESTAÑAS DE NAVEGACIÓN -->
       <nav aria-label="Navegación principal" class="flex flex-wrap gap-1 pt-1">
-        <button data-tab="inicio" onclick="switchTab('inicio')" class="tab-btn active px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+        <button type="button" data-tab="inicio" onclick="switchTab('inicio')" class="tab-btn active px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
           Inicio
         </button>
-        <button data-tab="nosotros" onclick="switchTab('nosotros')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+        <button type="button" data-tab="nosotros" onclick="switchTab('nosotros')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
           Nosotros
         </button>
-        <button data-tab="productos" onclick="switchTab('productos')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+        <button type="button" data-tab="productos" onclick="switchTab('productos')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
           Productos
         </button>
-        <button data-tab="servicios" onclick="switchTab('servicios')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+        <button type="button" data-tab="servicios" onclick="switchTab('servicios')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
           Servicios
         </button>
-        <button data-tab="contacto" onclick="switchTab('contacto')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
+        <button type="button" data-tab="contacto" onclick="switchTab('contacto')" class="tab-btn px-5 py-2.5 rounded-t-lg text-sm text-slate-200">
           Contacto
         </button>
       </nav>
@@ -170,17 +165,16 @@
             Distribución especializada para la industria petrolera, petroquímica y de gas bajo estándares internacionales <strong>API, ASME y ASTM</strong>, con trazabilidad documental completa y despacho logístico oportuno.
           </p>
           <div class="pt-2 flex flex-wrap gap-3">
-            <button onclick="switchTab('productos')" class="px-5 py-2.5 rounded-lg bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold text-sm transition">
+            <button type="button" onclick="switchTab('productos')" class="px-5 py-2.5 rounded-lg bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold text-sm transition">
               Ver Líneas de Producto
             </button>
-            <button onclick="switchTab('nosotros')" class="px-5 py-2.5 rounded-lg bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-300 transition">
+            <button type="button" onclick="switchTab('nosotros')" class="px-5 py-2.5 rounded-lg bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-300 transition">
               Misión, Visión y Valores
             </button>
           </div>
         </div>
       </div>
 
-      <!-- Resumen rápido de líneas -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="spec-card rounded-lg p-6">
           <p class="text-xs font-bold uppercase tracking-wider text-[#143663] mb-1">Línea 01</p>
@@ -188,7 +182,7 @@
           <p class="text-sm text-slate-600 mb-4">
             Bola, compuerta, retención y globo en clases ANSI/ASME 150 a 2500 (API 6D, API 600 y API 602).
           </p>
-          <button onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="text-sm font-semibold text-[#143663] hover:underline">
+          <button type="button" onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="text-sm font-semibold text-[#143663] hover:underline">
             Solicitar cotización →
           </button>
         </div>
@@ -199,7 +193,7 @@
           <p class="text-sm text-slate-600 mb-4">
             Welding Neck, Slip-On, Blind, roscadas y Lap Joint en ASTM A105 y ASTM A182 (ASME B16.5 y B16.47).
           </p>
-          <button onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="text-sm font-semibold text-[#143663] hover:underline">
+          <button type="button" onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="text-sm font-semibold text-[#143663] hover:underline">
             Solicitar cotización →
           </button>
         </div>
@@ -210,7 +204,7 @@
           <p class="text-sm text-slate-600 mb-4">
             Buttweld, forjados NPT/Socket Weld 3000 y 6000 lb, espárragos ASTM A193 B7 y juntas espirometálicas.
           </p>
-          <button onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="text-sm font-semibold text-[#143663] hover:underline">
+          <button type="button" onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="text-sm font-semibold text-[#143663] hover:underline">
             Solicitar cotización →
           </button>
         </div>
@@ -277,7 +271,6 @@
         </div>
 
         <div class="space-y-6">
-          <!-- 1. Válvulas -->
           <article class="spec-card rounded-lg p-6">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
               <div>
@@ -285,7 +278,7 @@
                 <h2 class="font-industrial text-2xl font-bold text-slate-900">Válvulas Industriales de Alta Presión</h2>
                 <p class="text-sm text-slate-600">Soluciones de aislamiento y control de flujo con certificación de pruebas de fábrica.</p>
               </div>
-              <button onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+              <button type="button" onclick="quoteProduct('Válvulas Industriales de Alta Presión')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
                 Solicitar Cotización
               </button>
             </div>
@@ -302,7 +295,6 @@
             </div>
           </article>
 
-          <!-- 2. Bridas -->
           <article class="spec-card rounded-lg p-6">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
               <div>
@@ -310,7 +302,7 @@
                 <h2 class="font-industrial text-2xl font-bold text-slate-900">Bridas Especializadas (Flanges)</h2>
                 <p class="text-sm text-slate-600">Componentes de conexión esenciales para soportar altas presiones y cambios de temperatura severos.</p>
               </div>
-              <button onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+              <button type="button" onclick="quoteProduct('Bridas Especializadas (Flanges)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
                 Solicitar Cotización
               </button>
             </div>
@@ -330,7 +322,6 @@
             </div>
           </article>
 
-          <!-- 3. Accesorios -->
           <article class="spec-card rounded-lg p-6">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
               <div>
@@ -338,7 +329,7 @@
                 <h2 class="font-industrial text-2xl font-bold text-slate-900">Accesorios de Conexión (Fittings)</h2>
                 <p class="text-sm text-slate-600">Componentes forjados y para soldar a tope que aseguran juntas herméticas libres de fugas.</p>
               </div>
-              <button onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
+              <button type="button" onclick="quoteProduct('Accesorios de Conexión (Fittings)')" class="px-4 py-2 rounded bg-[#143663] hover:bg-[#1e4f8f] text-white text-sm font-semibold shrink-0 transition">
                 Solicitar Cotización
               </button>
             </div>
@@ -353,7 +344,7 @@
               </div>
               <div>
                 <p class="font-semibold text-slate-900 mb-1">Espárragos y Empaquetaduras:</p>
-                <p>Tornillería ASTM A193 B7 con tuercas A194 2H, combinados con juntas espirometalálicas (Spiral Wound) para un sellado óptimo.</p>
+                <p>Tornillería ASTM A193 B7 con tuercas A194 2H, combinados con juntas espirometálicas (Spiral Wound) para un sellado óptimo.</p>
               </div>
             </div>
           </article>
@@ -386,4 +377,93 @@
             </p>
           </div>
 
-          <div class="rounded-xl border border-slate-300 bg-gradient-to-b from-slate-50 to-white p
+          <div class="rounded-xl border border-slate-300 bg-gradient-to-b from-slate-50 to-white p-6 shadow-sm">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-[#143663] text-white mb-3">
+              Logística y Operación
+            </span>
+            <h2 class="font-industrial text-2xl font-bold text-slate-900 mb-3">
+              Despacho Oportuno y Soporte B2B
+            </h2>
+            <p class="text-sm md:text-base text-slate-700 leading-relaxed">
+              Coordinamos entregas ágiles hacia plantas, estaciones y proyectos industriales, acompañando a su equipo técnico y de compras desde la selección de especificación hasta la recepción en sitio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: CONTACTO -->
+    <section id="tab-contacto" class="tab-panel hidden space-y-6">
+      <div class="bg-white rounded-xl border border-slate-300 p-6 md:p-8 shadow-sm">
+        <h1 class="font-industrial text-3xl md:text-4xl font-bold text-slate-900 mb-4 border-b border-slate-200 pb-3">
+          Contacto y Cotizaciones B2B
+        </h1>
+        <form id="quote-form" class="grid grid-cols-1 md:grid-cols-2 gap-4" onsubmit="handleQuoteSubmit(event)">
+          <div>
+            <label for="quote-name" class="block text-sm font-semibold text-slate-700 mb-1">Nombre y empresa</label>
+            <input id="quote-name" type="text" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm" placeholder="Ej. Carlos Mendoza — Operaciones Industriales" />
+          </div>
+          <div>
+            <label for="quote-email" class="block text-sm font-semibold text-slate-700 mb-1">Correo electrónico</label>
+            <input id="quote-email" type="email" required class="w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm" placeholder="compras@empresa.com" />
+          </div>
+          <div class="md:col-span-2">
+            <label for="quote-product" class="block text-sm font-semibold text-slate-700 mb-1">Línea o producto a cotizar</label>
+            <input id="quote-product" type="text" class="w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm" placeholder="Válvulas, Bridas, Accesorios..." />
+          </div>
+          <div class="md:col-span-2">
+            <label for="quote-notes" class="block text-sm font-semibold text-slate-700 mb-1">Especificaciones, diámetro, clase o cantidades</label>
+            <textarea id="quote-notes" rows="4" class="w-full rounded-lg border border-slate-300 px-3.5 py-2 text-sm" placeholder="Indique norma, presión/clase, material y lugar de entrega..."></textarea>
+          </div>
+          <div class="md:col-span-2 flex items-center gap-4">
+            <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#143663] hover:bg-[#1e4f8f] text-white font-semibold text-sm transition">
+              Preparar solicitud
+            </button>
+            <span id="quote-status" class="text-sm text-slate-600"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#181c20] text-slate-300 text-xs py-5 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span>BRIVAL S.A.S. — Suministros de Bridas, Válvulas y Accesorios</span>
+      <span>Estándares API · ASME · ASTM</span>
+    </div>
+  </footer>
+
+  <script>
+    function switchTab(tabName) {
+      const panels = document.querySelectorAll('.tab-panel');
+      const buttons = document.querySelectorAll('.tab-btn');
+
+      panels.forEach((panel) => {
+        panel.classList.toggle('hidden', panel.id !== `tab-${tabName}`);
+      });
+
+      buttons.forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.tab === tabName);
+      });
+    }
+
+    function quoteProduct(productName) {
+      switchTab('contacto');
+      const productInput = document.getElementById('quote-product');
+      if (productInput) {
+        productInput.value = productName;
+        productInput.focus();
+      }
+    }
+
+    function handleQuoteSubmit(event) {
+      event.preventDefault();
+      const status = document.getElementById('quote-status');
+      if (status) {
+        status.textContent = 'Solicitud registrada en vista previa. Use WhatsApp B2B o su correo para enviarla.';
+      }
+    }
+  </script>
+</body>
+</html>
